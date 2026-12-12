@@ -37,7 +37,7 @@
 
     - name: Write the settings file from a template
       ansible.builtin.template:
-        src: bytown.env.j2
+        src: linkwatch.env.j2
         dest: /etc/linkwatch.env
         mode: "0644"
       notify: Restart linkwatch
