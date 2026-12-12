@@ -1,7 +1,7 @@
 services:
   linkwatch:
     build:
-      context: ./app
+      context: .
       args:
         SEED: "19"
     image: bytown-linkwatch:seed-19
