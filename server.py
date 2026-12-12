@@ -17,7 +17,7 @@ def handle(path, log_text):
     if path == "/summary":
         summary = linkwatch.summarize(linkwatch.read_log(log_text))
         return linkwatch.status_code(summary), linkwatch.to_json(summary)
-    return 200, json.dumps({"error": "not found"})
+    return 404, json.dumps({"error": "not found"})
 
 
 class Handler(BaseHTTPRequestHandler):
