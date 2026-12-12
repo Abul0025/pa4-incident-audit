@@ -40,7 +40,7 @@ def uptime_percent(up, total):
 
 def mgmt_port(index):
     """Return the management port of device number index: 9000 + SEED * 10 + index."""
-    return 9000 + SEED * 100 + index
+    return 9000 + SEED * 10 + index
 
 
 def summarize(records):
