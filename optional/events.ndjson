@@ -17,7 +17,7 @@
 {"index": {"_index": "bytown-events"}}
 {"id": 8, "path": "/index.html", "status": 200, "bytes": 4543}
 {"index": {"_index": "bytown-events"}}
-{'id': 9, 'path': '/api/alerts', 'status': 500, 'bytes': 703}
+{"id": 9, "path": "/api/alerts", "status": 500, "bytes": 703}
 {"index": {"_index": "bytown-events"}}
 {"id": 10, "path": "/login", "status": 500, "bytes": 237}
 {"index": {"_index": "bytown-events"}}
