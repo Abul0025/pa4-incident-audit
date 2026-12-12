@@ -14,7 +14,7 @@ def parse_line(line):
     parts = line.split()
     return {
         "time": parts[0],
-        "device": parts[2],
+        "device": parts[1],
         "state": parts[2],
         "latency_ms": float(parts[3]),
     }
